@@ -7,4 +7,4 @@ if entrades >= 4:
     print("Descompte aplicat!")
 else:
     print("Sense descompte.")
-print("Hola " + nom + ", el total a pagar és: " + str(total) + "euros")
+print("Hola " + nom + ", el total a pagar és: " + str(total) + " euros")

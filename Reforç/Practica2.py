@@ -8,4 +8,4 @@ for n in numeros:
     else:
         comptador_senars += 1
 print("La suma dels parells és:", suma_parells)
-print("Total de numeros de senars: ", comptador_senars)
+print("Total de números de senars:", comptador_senars)
